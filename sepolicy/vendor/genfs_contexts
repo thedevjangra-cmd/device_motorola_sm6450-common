@@ -1,0 +1,8 @@
+# Bluetooth
+genfscon proc /config/bt_mac    u:object_r:vendor_proc_bt_mac:s0
+
+# Extcon
+genfscon sysfs /devices/platform/soc/soc:spf_core_platform/soc:spf_core_platform:lpass-cdc/wcd937x-codec/extcon u:object_r:sysfs_extcon:s0
+
+# Wakeup
+genfscon sysfs /devices/platform/soc/soc:qcom,pmic_glink_log/soc:qcom,pmic_glink_log:qcom,bm_adsp_ulog/wakeup u:object_r:sysfs_wakeup:s0

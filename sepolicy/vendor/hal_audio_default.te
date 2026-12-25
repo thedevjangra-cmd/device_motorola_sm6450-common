@@ -1,0 +1,5 @@
+dontaudit hal_audio_default debugfs:dir read;
+
+# Audio HAL reads battery nodes (speaker protection / thermal)
+allow hal_audio_default vendor_sysfs_battery_supply:dir search;
+allow hal_audio_default vendor_sysfs_battery_supply:file r_file_perms;
