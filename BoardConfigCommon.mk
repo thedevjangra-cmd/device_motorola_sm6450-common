@@ -182,7 +182,7 @@ TARGET_KERNEL_EXT_MODULES += \
 BOARD_USES_METADATA_PARTITION := true
 
 # Partitions
--include vendor/rr/config/BoardConfigReservedSize.mk
+-include vendor/lineage/config/BoardConfigReservedSize.mk
 
 BOARD_FLASH_BLOCK_SIZE := 131072 # (BOARD_KERNEL_PAGESIZE * 32)
 BOARD_BOOTIMAGE_PARTITION_SIZE := 100663296
